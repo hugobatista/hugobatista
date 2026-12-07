@@ -28,6 +28,7 @@ Bionic reading metaguiding tool to enhance reading focus and speed, particularly
 - ⛔ [**opencode-branch-guard**](https://go.hugobatista.com/github/opencode-branch-guard) – OpenCode plugin that blocks git mutations (`commit`, `push`, `merge`, `rebase`, …) on protected branches, with per-branch and per-repository policies
 - 📝 [**opencode-prompt-logger**](https://go.hugobatista.com/github/opencode-prompt-logger) – Logs the assembled system prompt and the raw HTTP body of every model request to a rolling NDJSON file, so you can inspect exactly what the model received
 - 📊 [**opencode-usage-insights**](https://go.hugobatista.com/github/opencode-usage-insights) – OpenCode plugin with a live turn telemetry line and a persistent SQLite usage record, read back by an interactive `/usage` panel: models, endpoints, prompt cache, periods and latency
+- 📌 [**opencode-scroll-keeper**](https://go.hugobatista.com/github/opencode-scroll-keeper) – OpenCode Desktop plugin that keeps the timeline scroll position across session switches, with persistence and retention settings
 
 ## 🔐 Security, Privacy & Identity
 
