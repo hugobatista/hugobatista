@@ -29,6 +29,7 @@ Bionic reading metaguiding tool to enhance reading focus and speed, particularly
 - 📝 [**opencode-prompt-logger**](https://go.hugobatista.com/github/opencode-prompt-logger) – Logs the assembled system prompt and the raw HTTP body of every model request to a rolling NDJSON file, so you can inspect exactly what the model received
 - 📊 [**opencode-usage-insights**](https://go.hugobatista.com/github/opencode-usage-insights) – OpenCode plugin with a live turn telemetry line and a persistent SQLite usage record, read back by an interactive `/usage` panel: models, endpoints, prompt cache, periods and latency
 - 📌 [**opencode-scroll-keeper**](https://go.hugobatista.com/github/opencode-scroll-keeper) – OpenCode Desktop plugin that keeps the timeline scroll position across session switches, with persistence and retention settings
+- 🐍 [**opencode-snake-game**](https://go.hugobatista.com/github/opencode-snake-game) – OpenCode plugin that opens a transparent snake-game overlay while the agent works and closes it when the agent is done
 
 ## 🔐 Security, Privacy & Identity
 
@@ -66,11 +67,11 @@ Bionic reading metaguiding tool to enhance reading focus and speed, particularly
 
 ## 🎮 Games & Fun
 
-### 🐍 **opensnake** – Don't doomscroll, play snake
+### 🐍 **opencode-snake-game** – Don't doomscroll, play snake
 
-The agent is thinking. You're doomscrolling. opensnake replaces that with a classic snake game on a transparent overlay — right over your editor. Built with **Pygame** for OpenCode users who hate waiting.
+The agent is thinking. You're doomscrolling. opencode-snake-game replaces that with a classic snake game on a transparent overlay — right over your editor — that opens while OpenCode is working and closes when the agent is done. Bundled Python/Pygame game in an OpenCode plugin.
 
-[GitHub](https://go.hugobatista.com/github/opensnake) | `pip install opensnake`
+[GitHub](https://go.hugobatista.com/github/opencode-snake-game) | `opencode plugin add opencode-snake-game`
 
 ### 🐰 **Bouncy Dash** – 3D Browser Game
 [Play Now](https://bouncy-dash.hugobatista.com/)
